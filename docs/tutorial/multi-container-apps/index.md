@@ -263,3 +263,5 @@ ports, and more! That's a lot to remember and it's certainly making things harde
 
 In the next section, we'll talk about Docker Compose. With Docker Compose, we can share our application stacks in a
 much easier way and let others spin them up with a single (and simple) command!
+
+# updated 2024-04-13T02:48:01
