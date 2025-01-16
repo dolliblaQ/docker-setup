@@ -117,3 +117,5 @@ But, guess what? We received great news!
 In order to prepare for production, we need to migrate our database from working in SQLite to something that can scale a
 little better. For simplicity, we'll keep with a relational database and switch our application to use MySQL. But, how 
 should we run MySQL? How do we allow the containers to talk to each other? We'll talk about that next!
+
+# updated 2025-01-16T00:00:15
